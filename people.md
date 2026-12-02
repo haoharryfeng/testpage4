@@ -170,12 +170,17 @@ title: People
 </div>
 
 
+
+---
+
+
+
 <div class="container">
 
   <div class="row-fluid">
      <div class="span2">
 
-            <img src="./assets/pics/ZW.jpeg"
+            <img src="./assets/pics/ZW2.jpg"
                   title="Zixi Wang" alt="Zixi Wang"/>
         	</div>
 
