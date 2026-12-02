@@ -146,6 +146,54 @@ title: People
 
 ---
 
+### PhD Graduate Research Assistants
+
+<div class="container">
+
+  <div class="row-fluid">
+     <div class="span2">
+
+            <img src="./assets/pics/JD.jpg"
+                  title="Jingwen Deng" alt="Jingwen Deng"/>
+        	</div>
+
+    
+        <div class="span5">
+            <b>Jingwen Deng</b><br/>
+            PhD student in Biostatistics and Data Science<br/><br/>
+         <a href="https://www.linkedin.com/in/jingwen-deng/">LinkedIn</a><br/>
+    
+   
+       
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+
+  <div class="row-fluid">
+     <div class="span2">
+
+            <img src="./assets/pics/ZW.jpeg"
+                  title="Zixi Wang" alt="Zixi Wang"/>
+        	</div>
+
+    
+        <div class="span5">
+            <b>Zixi Wang</b><br/>
+            PhD student in Biostatistics and Data Science<br/><br/>
+         <a href="https://www.linkedin.com/in/zixi-wang-a81599237/">LinkedIn</a><br/>
+    
+   
+       
+        </div>
+    </div>
+</div>
+
+
+
+---
 
 
 <!--
